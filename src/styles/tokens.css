@@ -1,0 +1,41 @@
+:root {
+  /* Midnight Blue Surface Hierarchy */
+  --bg-midnight-deep: #050811;
+  --bg-midnight: #080f21;
+  --bg-midnight-elevated: #0d1733;
+  --bg-midnight-card: #0f1c3d;
+  --bg-midnight-hover: #142652;
+  --bg-midnight-glass: rgba(8, 15, 33, 0.84);
+
+  /* Midnight Borders & Hairlines */
+  --border-subtle: rgba(148, 179, 253, 0.13);
+  --border-medium: rgba(148, 179, 253, 0.24);
+  --border-strong: rgba(147, 197, 253, 0.44);
+
+  /* Midnight Cobalt & Ice Blue Accents */
+  --accent-cobalt: #3b82f6;
+  --accent-cobalt-deep: #1d4ed8;
+  --accent-ice: #93c5fd;
+  --accent-ice-bright: #bfdbfe;
+  --accent-ice-soft: rgba(147, 197, 253, 0.1);
+  --accent-cobalt-glow: rgba(59, 130, 246, 0.18);
+  --status-online: #34d399;
+
+  /* Editorial Ink (High Contrast on Midnight Blue) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Cascadia Code', Consolas, monospace;
+
+  /* Motion & Radii */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --container-max: 1180px;
+  --header-height: 74px;
+}
