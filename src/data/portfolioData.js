@@ -129,24 +129,6 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/Rafly2005',
   },
   {
-    id: 'epiket-sdn',
-    featured: false,
-    category: 'Web Bisnis & Sekolah',
-    year: '2026',
-    title: 'e-Piket SDN Klampis Ngasem 1',
-    subtitle: 'Sistem informasi jadwal & monitoring piket sekolah berbasis web',
-    summary:
-      'Platform digital untuk membantu pengelolaan jadwal piket di SDN Klampis Ngasem 1 Surabaya dengan tampilan antarmuka yang ringan, jelas, dan mudah diakses oleh staf maupun guru.',
-    stack: ['HTML5', 'Tailwind CSS', 'JavaScript', 'FontAwesome'],
-    architectureNotes: [
-      'App-shell responsif dengan header identitas sekolah dan tata letak jadwal yang mudah dipindai.',
-      'Interaktivitas JavaScript modular untuk pengelolaan status piket harian.',
-      'Dirancang kontras tinggi agar nyaman dibaca pada perangkat desktop maupun tablet sekolah.',
-    ],
-    previewType: 'epiket',
-    repoUrl: 'https://github.com/Rafly2005',
-  },
-  {
     id: 'umkm-storefronts',
     featured: false,
     category: 'Web Bisnis & Sekolah',
