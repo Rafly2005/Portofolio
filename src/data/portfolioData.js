@@ -1,6 +1,6 @@
 export const PROFILE = {
   brand: 'MY JOURNEY',
-  avatarUrl: './images/Poto ku.jpeg',
+  avatarUrl: '/Portofolio/images/Poto ku.jpeg',
   name: 'RAFLY RIZKY PRATAMA',
   shortName: 'Rafly R. Pratama',
   role: 'Mahasiswa Informatika',
