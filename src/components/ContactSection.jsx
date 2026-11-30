@@ -30,7 +30,7 @@ export default function ContactSection() {
             <span className="section-kicker">05 // Kontak &amp; Kolaborasi</span>
             <h2 className="section-title">Mari berdiskusi tentang proyek web berikutnya.</h2>
             <p className="section-subtitle">
-              Saya terbuka untuk kesempatan magang, kolaborasi pengembangan aplikasi kampus, maupun pembuatan antarmuka web yang rapi dan terstruktur.
+              Saya terbuka untuk kesempatan magang dan berkolaborasi dalampengembangan aplikasi kampus, maupun pembuatan antarmuka web yang rapi dan terstruktur.
             </p>
 
             <div className="contact-email-box">

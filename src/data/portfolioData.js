@@ -87,7 +87,7 @@ export const SKILL_GROUPS = [
     code: 'STACK // 03',
     title: 'Tools & Alur Kerja',
     summary: 'Perkakas pendukung untuk version control, perancangan sistem, dan dokumentasi kerja.',
-    items: ['Git & GitHub', 'Visual Studio Code', 'Draw.io (Diagram Sistem)', 'Laragon Local Stack', 'Microsoft Office'],
+    items: ['Git & GitHub', 'Visual Studio Code', 'Draw.io', 'Laragon', 'Microsoft Office'],
   },
 ];
 
