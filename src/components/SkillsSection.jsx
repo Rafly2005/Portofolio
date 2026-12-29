@@ -8,7 +8,7 @@ export default function SkillsSection() {
           <span className="section-kicker">02 // Kemampuan &amp; Tech Stack</span>
           <h2 className="section-title">Perangkat yang saya gunakan dalam pengembangan.</h2>
           <p className="section-subtitle">
-            Kombinasi teknologi frontend modern, pemrograman server-side PHP &amp; MySQL, serta perkakas kolaborasi yang aktif saya pakai di proyek kuliah maupun eksplorasi mandiri.
+            Kombinasi Dari Teknologi Frontend Modern, pemrograman server-side PHP &amp; MySQL, serta perkakas kolaborasi yang aktif saya pakai di proyek kuliah maupun eksplorasi mandiri.
           </p>
         </div>
 
