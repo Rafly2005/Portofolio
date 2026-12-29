@@ -1,13 +1,19 @@
 import { useEffect, useRef } from 'react';
 
-const COLORS = [
+const DARK_COLORS = [
   [59, 130, 246],
   [37, 99, 235],
   [99, 102, 241],
   [139, 92, 246],
 ];
+const LIGHT_COLORS = [
+  [96, 165, 250],
+  [59, 130, 246],
+  [129, 140, 248],
+  [165, 180, 252],
+];
 
-function createParticles(width, height) {
+function createParticles(width, height, colors) {
   const area = width * height;
   const mobile = width < 640;
   const count = Math.max(
@@ -26,12 +32,12 @@ function createParticles(width, height) {
       size: 0.55 + depth * 1.4,
       opacity: 0.2 + Math.random() * 0.46,
       depth,
-      color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      color: colors[Math.floor(Math.random() * colors.length)],
     };
   });
 }
 
-export default function HeroParticleBackground() {
+export default function HeroParticleBackground({ theme }) {
   const canvasRef = useRef(null);
 
   useEffect(() => {
@@ -59,7 +65,7 @@ export default function HeroParticleBackground() {
       canvas.width = Math.round(width * pixelRatio);
       canvas.height = Math.round(height * pixelRatio);
       context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
-      particles = createParticles(width, height);
+      particles = createParticles(width, height, theme === 'light' ? LIGHT_COLORS : DARK_COLORS);
       draw(elapsed, false);
     };
 
@@ -78,8 +84,8 @@ export default function HeroParticleBackground() {
         height * 0.52 + parallaxY,
         Math.min(width * 0.4, 430),
       );
-      bloom.addColorStop(0, 'rgba(50, 83, 204, 0.055)');
-      bloom.addColorStop(0.48, 'rgba(76, 62, 178, 0.028)');
+      bloom.addColorStop(0, theme === 'light' ? 'rgba(59, 130, 246, 0.035)' : 'rgba(50, 83, 204, 0.055)');
+      bloom.addColorStop(0.48, theme === 'light' ? 'rgba(129, 140, 248, 0.018)' : 'rgba(76, 62, 178, 0.028)');
       bloom.addColorStop(1, 'rgba(76, 62, 178, 0)');
       context.fillStyle = bloom;
       context.fillRect(0, 0, width, height);
@@ -89,7 +95,7 @@ export default function HeroParticleBackground() {
         const wave = Math.sin(particle.x * Math.PI * 5.2 + time * 0.22 + particle.phase) * particle.spread;
         const y = height * (0.5 + wave + particle.yOffset) + parallaxY * particle.depth;
         const twinkle = animate ? 0.63 + Math.sin(time * 0.75 + particle.phase) * 0.37 : 0.72;
-        const alpha = particle.opacity * twinkle;
+        const alpha = particle.opacity * twinkle * (theme === 'light' ? 0.7 : 1);
         const [red, green, blue] = particle.color;
 
         context.beginPath();
@@ -163,7 +169,7 @@ export default function HeroParticleBackground() {
       document.removeEventListener('visibilitychange', handleVisibility);
       reducedMotion.removeEventListener('change', handleMotionChange);
     };
-  }, []);
+  }, [theme]);
 
   return <canvas ref={canvasRef} className="hero-particle-canvas" aria-hidden="true" />;
 }

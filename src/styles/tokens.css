@@ -1,4 +1,6 @@
 :root {
+  color-scheme: dark;
+
   /* Midnight Blue Surface Hierarchy */
   --bg-midnight-deep: #050811;
   --bg-midnight: #080f21;
@@ -6,6 +8,45 @@
   --bg-midnight-card: #0f1c3d;
   --bg-midnight-hover: #142652;
   --bg-midnight-glass: rgba(8, 15, 33, 0.84);
+  --page-gradient-end: #070d1d;
+  --bg-brand-start: #132248;
+  --bg-brand-end: #091228;
+  --bg-monogram-start: #1b3168;
+  --bg-dossier-end: #091227;
+  --bg-project-visual-start: #091227;
+  --bg-project-visual-end: #0d1b3e;
+  --bg-mockup: #060b18;
+  --bg-mockup-chrome: #0a132b;
+  --bg-mockup-stat: #0b1634;
+  --bg-modal-backdrop: rgba(4, 7, 16, 0.82);
+  --bg-drawer-backdrop: rgba(5, 8, 17, 0.78);
+  --bg-mobile-link: rgba(8, 15, 33, 0.55);
+  --bg-overlay-soft: rgba(5, 8, 17, 0.48);
+  --bg-overlay-strong: rgba(5, 8, 17, 0.55);
+  --bg-overlay-light: rgba(5, 8, 17, 0.42);
+  --shadow-overlay: rgba(0, 0, 0, 0.75);
+  --shadow-card: rgba(10, 20, 48, 0.9);
+  --shadow-modal: rgba(0, 0, 0, 0.85);
+  --inset-highlight: rgba(191, 219, 254, 0.14);
+  --button-border: rgba(147, 197, 253, 0.35);
+  --button-shadow: rgba(59, 130, 246, 0.55);
+  --button-shadow-hover: rgba(59, 130, 246, 0.75);
+  --contact-gradient-start: #101f44;
+  --mockup-dot: rgba(148, 179, 253, 0.32);
+  --success-bg: rgba(52, 211, 153, 0.14);
+  --success-text: #6ee7b7;
+  --success-border: rgba(52, 211, 153, 0.3);
+  --status-glow: rgba(52, 211, 153, 0.16);
+  --ambient-glow-one: rgba(29, 78, 216, 0.22);
+  --ambient-glow-two: rgba(30, 58, 138, 0.2);
+  --ambient-grid: rgba(147, 197, 253, 0.028);
+  --particle-opacity: 0.84;
+  --mockup-highlight: rgba(59, 130, 246, 0.35);
+  --mockup-highlight-border: rgba(147, 197, 253, 0.35);
+  --mockup-banner-start: rgba(29, 78, 216, 0.32);
+  --mockup-banner-end: rgba(15, 28, 61, 0.9);
+  --mockup-badge-bg: rgba(59, 130, 246, 0.22);
+  --mockup-badge-border: rgba(147, 197, 253, 0.25);
 
   /* Midnight Borders & Hairlines */
   --border-subtle: rgba(148, 179, 253, 0.13);
@@ -38,4 +79,68 @@
   --radius-xl: 24px;
   --container-max: 1180px;
   --header-height: 74px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-midnight-deep: #f5f7fc;
+  --bg-midnight: #f5f7fc;
+  --bg-midnight-elevated: #edf2fa;
+  --bg-midnight-card: #ffffff;
+  --bg-midnight-hover: #e8effb;
+  --bg-midnight-glass: rgba(255, 255, 255, 0.88);
+  --page-gradient-end: #f5f7fc;
+  --bg-brand-start: #e6eefc;
+  --bg-brand-end: #f8faff;
+  --bg-monogram-start: #dbeafe;
+  --bg-dossier-end: #f5f8ff;
+  --bg-project-visual-start: #eaf0fa;
+  --bg-project-visual-end: #f4f7fc;
+  --bg-mockup: #f8faff;
+  --bg-mockup-chrome: #edf2fa;
+  --bg-mockup-stat: #f1f5fb;
+  --bg-modal-backdrop: rgba(16, 28, 54, 0.42);
+  --bg-drawer-backdrop: rgba(16, 28, 54, 0.2);
+  --bg-mobile-link: rgba(255, 255, 255, 0.82);
+  --bg-overlay-soft: rgba(226, 232, 240, 0.8);
+  --bg-overlay-strong: rgba(226, 232, 240, 0.9);
+  --bg-overlay-light: rgba(226, 232, 240, 0.72);
+  --shadow-overlay: rgba(30, 41, 59, 0.12);
+  --shadow-card: rgba(37, 99, 235, 0.12);
+  --shadow-modal: rgba(15, 23, 42, 0.2);
+  --inset-highlight: rgba(255, 255, 255, 0.9);
+  --button-border: rgba(37, 99, 235, 0.28);
+  --button-shadow: rgba(37, 99, 235, 0.2);
+  --button-shadow-hover: rgba(37, 99, 235, 0.28);
+  --contact-gradient-start: #ffffff;
+  --mockup-dot: #cbd5e1;
+  --success-bg: rgba(5, 150, 105, 0.09);
+  --success-text: #047857;
+  --success-border: rgba(5, 150, 105, 0.24);
+  --status-glow: rgba(5, 150, 105, 0.13);
+  --ambient-glow-one: rgba(37, 99, 235, 0.09);
+  --ambient-glow-two: rgba(99, 102, 241, 0.06);
+  --ambient-grid: rgba(37, 99, 235, 0.035);
+  --particle-opacity: 0.42;
+  --mockup-highlight: rgba(37, 99, 235, 0.14);
+  --mockup-highlight-border: rgba(37, 99, 235, 0.24);
+  --mockup-banner-start: rgba(37, 99, 235, 0.12);
+  --mockup-banner-end: rgba(219, 234, 254, 0.72);
+  --mockup-badge-bg: rgba(37, 99, 235, 0.1);
+  --mockup-badge-border: rgba(37, 99, 235, 0.2);
+
+  --border-subtle: #e2e8f0;
+  --border-medium: #cbd5e1;
+  --border-strong: rgba(37, 99, 235, 0.48);
+  --accent-cobalt: #2563eb;
+  --accent-cobalt-deep: #1d4ed8;
+  --accent-ice: #2563eb;
+  --accent-ice-bright: #1d4ed8;
+  --accent-ice-soft: rgba(37, 99, 235, 0.09);
+  --accent-cobalt-glow: rgba(37, 99, 235, 0.14);
+  --status-online: #059669;
+  --text-primary: #101c36;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
 }

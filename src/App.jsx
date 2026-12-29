@@ -15,6 +15,19 @@ export default function App() {
   const [activeSection, setActiveSection] = useState('');
   const [mobileOpen, setMobileOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
+  const [theme, setTheme] = useState(() => (
+    typeof document !== 'undefined' && document.documentElement.dataset.theme
+  ) || 'dark');
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#F5F7FC' : '#080F21');
+    try {
+      localStorage.setItem('my-journey-theme', theme);
+    } catch {
+      // The selected theme still works when browser storage is unavailable.
+    }
+  }, [theme]);
 
   useEffect(() => {
     const revealElements = Array.from(document.querySelectorAll('.reveal'));
@@ -75,10 +88,12 @@ export default function App() {
         mobileOpen={mobileOpen}
         onToggleMobile={() => setMobileOpen((prev) => !prev)}
         onCloseMobile={() => setMobileOpen(false)}
+        theme={theme}
+        onToggleTheme={() => setTheme((current) => current === 'dark' ? 'light' : 'dark')}
       />
 
       <main id="main-content">
-        <HeroSection onSelectProject={setSelectedProject} />
+        <HeroSection onSelectProject={setSelectedProject} theme={theme} />
         <AboutSection />
         <SkillsSection />
         <ProjectsSection onSelectProject={setSelectedProject} />

@@ -4,7 +4,7 @@ import { PROFILE, PROJECTS } from '../data/portfolioData';
 import { GithubIcon } from './Icons';
 import HeroParticleBackground from './HeroParticleBackground';
 
-export default function HeroSection({ onSelectProject }) {
+export default function HeroSection({ onSelectProject, theme }) {
   const [dossierTab, setDossierTab] = useState('ringkasan');
   const [avatarFailed, setAvatarFailed] = useState(false);
 
@@ -16,7 +16,7 @@ export default function HeroSection({ onSelectProject }) {
 
   return (
     <section id="top" className="hero-section">
-      <HeroParticleBackground />
+      <HeroParticleBackground theme={theme} />
       <div className="container hero-grid">
         <div>
           <div className="hero-eyebrow">

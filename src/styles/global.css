@@ -19,9 +19,9 @@ body {
   min-height: 100vh;
   background-color: var(--bg-midnight);
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(29, 78, 216, 0.22), transparent 65%),
-    radial-gradient(ellipse 50% 40% at 92% 22%, rgba(30, 58, 138, 0.2), transparent 60%),
-    linear-gradient(180deg, var(--bg-midnight-deep) 0%, var(--bg-midnight) 30%, #070d1d 100%);
+    radial-gradient(ellipse 80% 50% at 50% -10%, var(--ambient-glow-one), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 92% 22%, var(--ambient-glow-two), transparent 60%),
+    linear-gradient(180deg, var(--bg-midnight-deep) 0%, var(--bg-midnight) 30%, var(--page-gradient-end) 100%);
   color: var(--text-primary);
   font-size: 1rem;
   line-height: 1.65;
@@ -36,8 +36,8 @@ body::before {
   pointer-events: none;
   z-index: 0;
   background-image:
-    linear-gradient(to right, rgba(147, 197, 253, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(147, 197, 253, 0.028) 1px, transparent 1px);
+    linear-gradient(to right, var(--ambient-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--ambient-grid) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: radial-gradient(circle at 50% 25%, black 35%, transparent 90%);
 }
@@ -100,6 +100,48 @@ p {
 .app-root {
   position: relative;
   z-index: 1;
+}
+
+html,
+body,
+.site-header,
+.brand-mark,
+.mobile-toggle,
+.mobile-drawer,
+.mobile-drawer-panel,
+.mobile-nav-link,
+.hero-eyebrow,
+.dossier-card,
+.dossier-tabs,
+.dossier-tab,
+.dossier-monogram,
+.dossier-spec-row,
+.dossier-project-mini,
+.skill-card,
+.tag-pill,
+.filter-btn,
+.project-card,
+.project-visual-wrap,
+.mockup-frame,
+.mockup-chrome,
+.mockup-sidebar,
+.mockup-nav-pill,
+.mockup-banner,
+.mockup-stat-box,
+.mockup-badge,
+.timeline-card,
+.contact-panel,
+.contact-email-box,
+.channel-card,
+.site-footer,
+.modal-backdrop,
+.modal-panel,
+.modal-close,
+.btn,
+.theme-toggle {
+  transition-property: color, background-color, background-image, border-color, box-shadow, transform;
+  transition-duration: 300ms;
+  transition-timing-function: ease;
 }
 
 .container {
@@ -179,13 +221,13 @@ p {
 .btn-primary {
   background: linear-gradient(135deg, var(--accent-cobalt) 0%, var(--accent-cobalt-deep) 100%);
   color: #ffffff;
-  border-color: rgba(147, 197, 253, 0.35);
-  box-shadow: 0 10px 26px -10px rgba(59, 130, 246, 0.55);
+  border-color: var(--button-border);
+  box-shadow: 0 10px 26px -10px var(--button-shadow);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px -10px rgba(59, 130, 246, 0.75);
+  box-shadow: 0 14px 30px -10px var(--button-shadow-hover);
   border-color: var(--accent-ice);
 }
 
@@ -199,7 +241,7 @@ p {
   transform: translateY(-2px);
   background: var(--bg-midnight-hover);
   border-color: var(--accent-ice);
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .btn-ghost {
