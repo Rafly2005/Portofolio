@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowRight, Mail, ChevronRight } from 'lucide-react';
 import { PROFILE, PROJECTS } from '../data/portfolioData';
 import { GithubIcon } from './Icons';
+import HeroParticleBackground from './HeroParticleBackground';
 
 export default function HeroSection({ onSelectProject }) {
   const [dossierTab, setDossierTab] = useState('ringkasan');
@@ -15,6 +16,7 @@ export default function HeroSection({ onSelectProject }) {
 
   return (
     <section id="top" className="hero-section">
+      <HeroParticleBackground />
       <div className="container hero-grid">
         <div>
           <div className="hero-eyebrow">
